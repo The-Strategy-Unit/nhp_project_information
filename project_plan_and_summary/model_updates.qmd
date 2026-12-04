@@ -3,7 +3,29 @@ title: "Model updates"
 order: 5
 ---
 
+# Update 2026/12/10
+
+## v6.2.0
+
+### Granular treatment specialty function codes
+
+Treatment specialty function ('tretspef') codes are no longer grouped.
+You can now adjust individual codes in the baseline adjustment and expat/repat sections of the inputs app.
+Results data in the outputs app and downloads is also broken down by these granular codes.
+
+### New peer lists
+
+Our list of trusts' peers (statistical nearest neighbours) has been updated to match [the Model Health System](https://www.england.nhs.uk/applications/model-hospital/) where possible.
+Read more in [the FAQ](../user_guide/FAQ.qmd#yhow-are-a-trusts-peers-selected).
+
+### OpenPlan
+
+We are continuing to roll out the 'OpenPlan' branding across our products.
+In particular, you'll now see references in the inputs and outputs apps.
+
 # Update 2026/11/05
+
+## OpenPlan branding
 
 The NHP model is being rebranded to the 'OpenPlan hospital demand model'.
 The names of key applications and assets will be progressively updated to reflect this change.
@@ -13,7 +35,7 @@ To read about why we are making this change, see this [explanation](/index.qmd).
 
 ## v6.1.0
 
-### Updated Inputs selection app 
+### Updated Inputs selection app
 
 Bug fix to ensure step counts that are produced by the model better align with model results.
 
@@ -27,13 +49,13 @@ Bug fixes in downloadable reports related to how messages in the reports are pre
 
 ### Updated Inputs selection app
 
-Inputs selection app appearance has been updated. 
+Inputs selection app appearance has been updated.
 
 ### Introduction of Progress app
 
-A new progress app has been introduced, reporting result generation progress. The user is automatically redirected to the progress app, once they click "Start" in Inputs selection.  
-Progress will not be lost if the app tab is closed; the user can access it again from Inputs selection by selecting the scenario they last launched, while the model is still running.  
-Once results have been generated, the user gets automatically redirected to the Outputs app that offers model results access and downloads. 
+A new progress app has been introduced, reporting result generation progress. The user is automatically redirected to the progress app, once they click "Start" in Inputs selection.
+Progress will not be lost if the app tab is closed; the user can access it again from Inputs selection by selecting the scenario they last launched, while the model is still running.
+Once results have been generated, the user gets automatically redirected to the Outputs app that offers model results access and downloads.
 
 # Update 2026/06/24
 
