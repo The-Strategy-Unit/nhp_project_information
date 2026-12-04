@@ -100,26 +100,6 @@ We mainly determine the group based on the `admimeth` field:
 - if the `admimeth` field begins with a `"1"`, and the `classpat` is `"1"`, then `"ordelec"`
 - if the `admimeth` field begins with a `"1"`, and the `classpat` is `"2"`, then `"daycase"`
 
-### `mainspef`
-
-We use `mainspef` to map to KH03 data. Any codes that do not map to the specialties in KH03 would cause a problem, so
-the following table is used:
-
-| old  | new |
-| ---- | --- |
-| 199  | 100 |
-| 499  | 300 |
-| 560  | 501 |
-| 600  | 300 |
-| 601  | 141 |
-| 902  | 141 |
-| 903  | 141 |
-| 904  | 141 |
-| 950  | 300 |
-| 960  | 300 |
-| NULL | 300 |
-| &    | 300 |
-
 ### `is_wla`
 
 We derived whether this is a waiting list admission based on whether the `admimeth` field is `"11"`
