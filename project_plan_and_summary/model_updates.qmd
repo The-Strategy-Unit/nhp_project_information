@@ -16,7 +16,7 @@ Results data in the outputs app and downloads is also broken down by these granu
 ### New peer lists
 
 Our list of trusts' peers (statistical nearest neighbours) has been updated to match [the Model Health System](https://www.england.nhs.uk/applications/model-hospital/) where possible.
-Read more in [the FAQ](../user_guide/FAQ.qmd#yhow-are-a-trusts-peers-selected).
+Read more in [the FAQ](../user_guide/FAQ.qmd#how-are-a-trusts-peers-selected).
 
 ### OpenPlan
 
