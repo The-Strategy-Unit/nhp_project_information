@@ -57,6 +57,96 @@ A new progress app has been introduced, reporting result generation progress. Th
 Progress will not be lost if the app tab is closed; the user can access it again from Inputs selection by selecting the scenario they last launched, while the model is still running.
 Once results have been generated, the user gets automatically redirected to the Outputs app that offers model results access and downloads.
 
+### Updated TPMA names
+
+TPMA names were updated for clarity and consistency.
+You should continue to use TPMA codes as a persistent identifier over time.
+You can see the full list of TPMAs in the table on [the TPMA lookup page](../user_guide/mitigators_lookup.qmd).
+
+<details><summary>Expand to see the full set of name changes.</summary>
+
+#### A&E TPMAs
+
+|Code      |Prior name                                                                  |New name                                                                              |
+|:---------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
+|AE-AA-001 |A&E Discharged No Investigation or Treatment (Adult, Ambulance Conveyed)    |Discharged from A&E with No Investigation or Treatment (Adult, Ambulance Conveyed)    |
+|AE-AA-002 |A&E Discharged No Investigation or Treatment (Adult, Walk-in)               |Discharged from A&E with No Investigation or Treatment (Adult, Walk-in)               |
+|AE-AA-003 |A&E Discharged No Investigation or Treatment (Children, Ambulance Conveyed) |Discharged from A&E with No Investigation or Treatment (Children, Ambulance Conveyed) |
+|AE-AA-004 |A&E Discharged No Investigation or Treatment (Children, Walk-in)            |Discharged from A&E with No Investigation or Treatment (Children, Walk-in)            |
+|AE-AA-005 |A&E Frequent Attenders (Adult, Ambulance Conveyed)                          |Frequent A&E Attenders (Adult, Ambulance Conveyed)                                    |
+|AE-AA-006 |A&E Frequent Attenders (Adult, Walk-in)                                     |Frequent A&E Attenders (Adult, Walk-in)                                               |
+|AE-AA-007 |A&E Frequent Attenders (Children, Ambulance Conveyed)                       |Frequent A&E Attenders (Children, Ambulance Conveyed)                                 |
+|AE-AA-008 |A&E Frequent Attenders (Children, Walk-in)                                  |Frequent A&E Attenders (Children, Walk-in)                                            |
+|AE-AA-009 |A&E Patients Left Before Being Treated (Adult, Ambulance Conveyed)          |Patients Leaving A&E Before Treatment (Adult, Ambulance Conveyed)                     |
+|AE-AA-010 |A&E Patients Left Before Being Treated (Adult, Walk-in)                     |Patients Leaving A&E Before Treatment (Adult, Walk-in)                                |
+|AE-AA-011 |A&E Patients Left Before Being Treated (Children, Ambulance Conveyed)       |Patients Leaving A&E Before Treatment (Children, Ambulance Conveyed)                  |
+|AE-AA-012 |A&E Patients Left Before Being Treated (Children, Walk-in)                  |Patients Leaving A&E Before Treatment (Children, Walk-in)                             |
+|AE-AA-013 |A&E Low Cost Discharged Attendances (Adult, Ambulance Conveyed)             |Low Cost Discharged A&E Attendances (Adult, Ambulance Conveyed)                       |
+|AE-AA-014 |A&E Low Cost Discharged Attendances (Adult, Walk-in)                        |Low Cost Discharged A&E Attendances (Adult, Walk-in)                                  |
+|AE-AA-015 |A&E Low Cost Discharged Attendances (Children, Ambulance Conveyed)          |Low Cost Discharged A&E Attendances (Children, Ambulance Conveyed)                    |
+|AE-AA-016 |A&E Low Cost Discharged Attendances (Children, Walk-in)                     |Low Cost Discharged A&E Attendances (Children, Walk-in)                               |
+
+#### Inpatients TPMAs
+
+|Code      |Prior name                                                                  |New name                                                                              |
+|:---------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
+|IP-AA-008 |End of Life Care Admissions (died within 2 days)                            |End of Life Care Admissions (Died Within 2 Days)                                      |
+|IP-AA-009 |End of Life Care Admissions (died within 3-14 days)                         |End of Life Care Admissions (Died Within 3-14 Days)                                   |
+|IP-AA-017 |Older People with Frailty Admissions (High Frailty Risk)                    |Frailty Admissions (High Frailty Risk)                                                |
+|IP-AA-018 |Older People with Frailty Admissions (Intermediate Frailty Risk)            |Frailty Admissions (Intermediate Frailty Risk)                                        |
+|IP-AA-019 |Intentional Self Harm Admissions                                            |Admissions Following Self-Harm                                                        |
+|IP-AA-020 |Medically Unexplained Symptoms Admissions                                   |Admission for Medically Unexplained Conditions                                        |
+|IP-AA-027 |Mental Health Admissions via Emergency Department                           |Mental Health Admissions via A&E                                                      |
+|IP-AA-030 |Virtual Wards Admission Avoidance (Acute Respiratory Infection)             |Admissions Amenable to Home-Based Management (Acute Respiratory Infection)            |
+|IP-AA-031 |Virtual Wards Admission Avoidance (Heart Failure)                           |Admissions Amenable to Home-Based Management (Heart Failure)                          |
+|IP-AA-032 |Admission With No Overnight Stay and No Procedure (Adults)                  |Short Stay Admissions with No Procedure (Adults)                                      |
+|IP-AA-033 |Admission With No Overnight Stay and No Procedure (Children)                |Short Stay Admissions with No Procedure (Children)                                    |
+|IP-EF-005 |Day Procedures: Occasionally performed as a Daycase                         |Planned Day Procedures (Occasionally Performed as a Daycase)                          |
+|IP-EF-006 |Day Procedures: Occasionally performed in Outpatients                       |Planned Day Procedures (Occasionally Performed in Outpatients)                        |
+|IP-EF-007 |Day Procedures: Usually performed as a Daycase                              |Planned Day Procedures (Usually Performed as a Daycase)                               |
+|IP-EF-008 |Day Procedures: Usually performed in Outpatients                            |Planned Day Procedures (Usually Performed in Outpatients)                             |
+|IP-EF-009 |Emergency Admission of Older People                                         |Long Stays for Older People                                                           |
+|IP-EF-010 |Enhanced Recovery (Bladder)                                                 |Enhanced Recovery after Planned Surgery (Bladder)                                     |
+|IP-EF-011 |Enhanced Recovery (Breast)                                                  |Enhanced Recovery after Planned Surgery (Breast)                                      |
+|IP-EF-012 |Enhanced Recovery (Colectomy)                                               |Enhanced Recovery after Planned Surgery (Colectomy)                                   |
+|IP-EF-013 |Enhanced Recovery (Hip)                                                     |Enhanced Recovery after Planned Surgery (Hip)                                         |
+|IP-EF-014 |Enhanced Recovery (Hysterectomy)                                            |Enhanced Recovery after Planned Surgery (Hysterectomy)                                |
+|IP-EF-015 |Enhanced Recovery (Knee)                                                    |Enhanced Recovery after Planned Surgery (Knee)                                        |
+|IP-EF-016 |Enhanced Recovery (Prostate)                                                |Enhanced Recovery after Planned Surgery (Prostate)                                    |
+|IP-EF-017 |Enhanced Recovery (Rectum)                                                  |Enhanced Recovery after Planned Surgery (Rectum)                                      |
+|IP-EF-018 |Excess Beddays (Elective Admissions)                                        |Excess Bed-Days (Elective Admissions)                                                 |
+|IP-EF-019 |Excess Beddays (Emergency Admissions)                                       |Excess Bed-Days (Emergency Admissions)                                                |
+|IP-EF-020 |General LoS Reduction: Elective Admissions                                  |Improved Inpatient Flow (Elective Admissions)                                         |
+|IP-EF-021 |General LoS Reduction: Emergency Admissions                                 |Improved Inpatient Flow (Emergency Admissions)                                        |
+|IP-EF-022 |Pre-op Length of Stay of 1 day                                              |Pre-Operative Delays (1 Day)                                                          |
+|IP-EF-023 |Pre-op Length of Stay of 2 days                                             |Pre-Operative Delays (2 Days)                                                         |
+|IP-EF-025 |Stroke Early Supported Discharge                                            |Early Supported Discharge Following Stroke                                            |
+|IP-EF-026 |Virtual Wards LoS Reduction (Acute Respiratory Infection)                   |Discharge Early for Home-Based Management (Acute Respiratory Infection)               |
+|IP-EF-027 |Virtual Wards LoS Reduction (Heart Failure)                                 |Discharge Early for Home-Based Management (Heart Failure)                             |
+
+#### Outpatients TPMAs
+
+|Code      |Prior name                                                                  |New name                                                                              |
+|:---------|:---------------------------------------------------------------------------|:-------------------------------------------------------------------------------------|
+|OP-AA-001 |Outpatient Consultant to Consultant Referrals (Adult, Non-Surgical)         |Consultant to Consultant Outpatient Referrals (Adult, Non-Surgical)                   |
+|OP-AA-002 |Outpatient Consultant to Consultant Referrals (Adult, Surgical)             |Consultant to Consultant Outpatient Referrals (Adult, Surgical)                       |
+|OP-AA-003 |Outpatient Consultant to Consultant Referrals (Children, Non-Surgical)      |Consultant to Consultant Outpatient Referrals (Children, Non-Surgical)                |
+|OP-AA-004 |Outpatient Consultant to Consultant Referrals (Children, Surgical)          |Consultant to Consultant Outpatient Referrals (Children, Surgical)                    |
+|OP-AA-005 |Outpatient Followup Appointment Reduction (Adult, Non-Surgical)             |Follow-Up Outpatient Attendances (Adult, Non-Surgical)                                |
+|OP-AA-006 |Outpatient Followup Appointment Reduction (Adult, Surgical)                 |Follow-Up Outpatient Attendances (Adult, Surgical)                                    |
+|OP-AA-007 |Outpatient Followup Appointment Reduction (Children, Non-Surgical)          |Follow-Up Outpatient Attendances (Children, Non-Surgical)                             |
+|OP-AA-008 |Outpatient Followup Appointment Reduction (Children, Surgical)              |Follow-Up Outpatient Attendances (Children, Surgical)                                 |
+|OP-AA-009 |Outpatient GP Referred First Attendance Reduction (Adult, Non-Surgical)     |GP Outpatient Referrals (Adult, Non-Surgical)                                         |
+|OP-AA-010 |Outpatient GP Referred First Attendance Reduction (Adult, Surgical)         |GP Outpatient Referrals (Adult, Surgical)                                             |
+|OP-AA-011 |Outpatient GP Referred First Attendance Reduction (Children, Non-Surgical)  |GP Outpatient Referrals (Children, Non-Surgical)                                      |
+|OP-AA-012 |Outpatient GP Referred First Attendance Reduction (Children, Surgical)      |GP Outpatient Referrals (Children, Surgical)                                          |
+|OP-EF-001 |Outpatient Convert to Tele-Attendance (Adult, Non-Surgical)                 |Remote Outpatient Attendances (Adult, Non-Surgical)                                   |
+|OP-EF-002 |Outpatient Convert to Tele-Attendance (Adult, Surgical)                     |Remote Outpatient Attendances (Adult, Surgical)                                       |
+|OP-EF-003 |Outpatient Convert to Tele-Attendance (Children, Non-Surgical)              |Remote Outpatient Attendances (Children, Non-Surgical)                                |
+|OP-EF-004 |Outpatient Convert to Tele-Attendance (Children, Surgical)                  |Remote Outpatient Attendances (Children, Surgical)                                    |
+
+</details>
+
 # Update 2026/06/24
 
 ## v5.2.0
