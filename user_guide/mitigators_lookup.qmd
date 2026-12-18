@@ -40,7 +40,8 @@ Major changes have included that:
 
 ## Unique codes
 
-The table contains unique TPMA codes, which make it easier to refer to and discuss TPMAs.
+The table contains unique codes for each TPMA, which make it easier to refer to and discuss TPMAs, especially because some have had their names tweaked for clarity and consistency.
+
 Each code is composed of:
 
 * an activity type, where 'IP' is inpatients, 'OP' is outpatients and 'AE' is accident and emergency
